@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">PulseWidget</string>
+    <string name="widget_name">PulseWidget</string>
+    <string name="widget_description">Adaptive lock-screen widget providing 3-second live glance moments and personalized stories.</string>
+</resources>
