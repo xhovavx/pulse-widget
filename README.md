@@ -27,3 +27,7 @@ npm install
 npm run dev           # Local dev server
 npm run dev -- --host # Expose over local network for mobile device testing
 npm run build         # Type-check and production build
+
+---
+
+Designed and built by [Hovav Nuriel](https://www.hovavnuriel.com), Head of Product Design · [Case study](https://www.hovavnuriel.com/thoughts/a-lock-screen-with-a-pulse) · [LinkedIn](https://www.linkedin.com/in/hovav/)
